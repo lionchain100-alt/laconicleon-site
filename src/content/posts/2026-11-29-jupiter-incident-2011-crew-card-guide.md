@@ -9,7 +9,10 @@ featured: false
 category: Tools
 theme: tools
 tags:
-  - JupiterIncident2011AIphotostoryKeysfanfiction
+  - Jupiter Incident 2011
+  - AI photo story
+  - Keys
+  - fan fiction
 language: en
 ---
 Updated 1 December 2026: this guide now covers the current AI photo-story tool. The original local crew-card maker is being retired.
@@ -33,7 +36,7 @@ An account and permission to use the portrait are required. AI likeness, express
 
 A new generated AI image uses a credit. Text edits to a completed image and repeat downloads are free. Those actions do not create a new scene.
 
-The AI tool processes uploaded portraits through an image service. The former card maker's “photos stay in your browser” statement does not describe AI generation. Read the [privacy policy](https://thejupiterincident.com/privacy), download the results you want to keep, and do not rely on a promised one-, two- or three-day deletion period.
+The AI tool processes uploaded portraits through an image service. The former card maker's “photos stay in your browser” statement does not describe AI generation. Read the [privacy policy](https://thejupiterincident.com/privacy), and download copies of the results you want to keep.
 
 ## Where the Keys fit into the story
 
