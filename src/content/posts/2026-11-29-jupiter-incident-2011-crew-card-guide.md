@@ -1,69 +1,44 @@
 ---
-title: Make a Jupiter Incident 2011 Crew Card Without Uploading Your Photo
-description: A practical walkthrough of the fictional crew-card maker, its two free PNG formats, local photo processing, and optional HD export credits.
+title: Turn One Portrait Into a Fictional Jupiter Incident AI Photo Story
+description: "A guide to the AI photo-story tool: one original portrait, fixed
+  1/3/4-photo packs, free text edits and repeat downloads, plus Keys source
+  notes."
 publishedAt: 2026-11-29T21:01:16+08:00
 draft: false
 featured: false
 category: Tools
 theme: tools
 tags:
-  - Jupiter Incident 2011
-  - crew card generator
-  - browser tools
-  - fan fiction
+  - JupiterIncident2011AIphotostoryKeysfanfiction
 language: en
 ---
+Updated 1 December 2026: this guide now covers the current AI photo-story tool. The original local crew-card maker is being retired.
 
-A fictional crew pass is a small creative project: choose a name, give the character a role, and decide what their last transmission might say. I built the [Jupiter Incident Crew Studio](https://thejupiterincident.com/cards) to make that process work directly in a browser.
+I maintain [The Jupiter Incident](https://thejupiterincident.com/), an independent fan-fiction archive and creative image tool. This is a guide to my own product. The space disaster is fictional; the resulting pictures are artwork, not evidence of a mission or a real person's experiences.
 
-I work on this tool and its accompanying archive. This is a walkthrough of my own product, rather than an independent review. The cards are unofficial fan fiction, not authentic mission documents or evidence of a real incident.
+## One portrait, a fixed photo story
 
-## Start with the free card
+Upload one original JPG, PNG or WebP portrait, up to 5 MB, that you have permission to use. The homepage tool creates a fixed sequence rather than a menu of unrelated scenes:
 
-You can make and download the free PNG without creating an account or uploading a photograph. The illustrated astronaut is the starting artwork.
+1. A crew photo.
+2. A Keys encounter.
+3. A Keys confrontation.
+4. A fictional survivor interview.
 
-1. Enter your fictional character's name, up to 28 characters.
-2. Choose a role and a status. These describe your character, not a real person's fate.
-3. Select Camera room, Armory, or Escape pods.
-4. Write a transmission of your own, up to 48 characters. It is labeled as fan-written on the print.
-5. Optionally choose a PNG, JPG, or WebP portrait under 8 MB that you have permission to use.
-6. Pick a format below the preview and choose **FREE PNG**.
+The package determines how much of that sequence you receive. The one-photo pack is $2.99 and covers the crew photo. The three-photo pack is $7.99 and covers the first three scenes. The four-photo pack is $9.99 and covers the full sequence. These are one-time packs; check the current [pricing and delivery details](https://thejupiterincident.com/pricing) before buying.
 
-The scene selector changes the location, timecode, and print labels. It uses the same astronaut illustration, rather than generating a different room. If you add a portrait, the browser center-crops it and converts it to the blue print treatment.
+An account and permission to use the portrait are required. AI likeness, expression and scene details can vary. Treat the examples as illustrations of the format, not a promise of an exact match.
 
-## Pick the shape before you export
+## New AI images and local edits are different
 
-| Format | Free output | What changes |
-| --- | --- | --- |
-| 4:5 | 1080 × 1350 PNG | A collectible crew pass with your name, role, status, and transmission |
-| 9:16 | 1080 × 1920 PNG | The complete pass plus a separate transmission panel underneath |
+A new generated AI image uses a credit. Text edits to a completed image and repeat downloads are free. Those actions do not create a new scene.
 
-The taller print is composed for the extra space; it does not stretch the pass. Social apps can crop previews or put controls over the edges, so check the image in the app where you intend to share it.
+The AI tool processes uploaded portraits through an image service. The former card maker's “photos stay in your browser” statement does not describe AI generation. Read the [privacy policy](https://thejupiterincident.com/privacy), download the results you want to keep, and do not rely on a promised one-, two- or three-day deletion period.
 
-Both free formats retain visible fiction notices. **Enlarge** opens a larger preview if you want to read the smaller print before downloading.
+## Where the Keys fit into the story
 
-## What stays on your device
+Keys, keis and kies are spellings used for the key-shaped creatures in circulating fan versions. Different edits change the crew, recordings and ending. The [Keys explanation and source notes](https://thejupiterincident.com/keys) separate that motif from claims about a real space event.
 
-The card maker processes the selected photo and personal card text in your browser. It does not upload the portrait or generated PNG to the site.
+Use your own portrait or an image you have permission to use. Keep the fiction notice and do not present generated scenes as news or an official credential.
 
-Before you choose sign-in or checkout, a temporary draft is kept in the current tab so your fields and processed photo can be restored on return. That temporary record is then removed. Ordinary refresh clears the editor, so save your PNG before closing the tab.
-
-Accounts and payments are separate from the image processing. A paid unlock records a design hash and a credit transaction; it does not create an online photo gallery. The [privacy policy](https://thejupiterincident.com/privacy) explains sessions, payments, and ordinary visit analytics.
-
-## When the HD option is useful
-
-The first-screen **UNLOCK HD** button opens the export-credit details. Opening that section does not purchase anything or spend a credit.
-
-HD exports are 2160 × 2700 for 4:5, or 2160 × 3840 for 9:16. Text and layout render at twice the free dimensions. The illustration stays the same. The large fiction stamp is removed, while a small unofficial-fiction notice remains.
-
-The one-time packs are $4.99 for one credit and $9.99 for three. Google sign-in associates credits with your account, and Waffo handles checkout. One credit unlocks one exact design in one format. Repeating that identical unlocked export uses no additional credit; changing a field, photo, or format creates another design. There is no subscription. Check the [current pricing and refund information](https://thejupiterincident.com/pricing) before buying.
-
-## Three questions before sharing
-
-**Is the Jupiter Incident 2011 real?** No. The archive covers fictional internet horror, and the card is a personal fan creation. The [fact-check page](https://thejupiterincident.com/is-it-real) separates the story from real space history.
-
-**Is my transmission from the original recording?** No. The text you enter is your own addition and is labeled fan-written. Different fan edits also use different timings and endings.
-
-**Can I use someone else's photo?** Use only an image you have permission to use. Keep the fiction notices, and do not present the result as an official credential.
-
-If you want to try it, [make a fictional crew card](https://thejupiterincident.com/cards), choose one format, and download the free version first.
+To try the current product, open the [AI Jupiter photo-story tool](https://thejupiterincident.com/), inspect the anonymized examples and choose the package that fits your project.
