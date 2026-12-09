@@ -41,7 +41,7 @@ const displayName = (name: string) => name.split('-').map((part) => part[0]?.toU
           <p class="summary zh">{project.summaryZh}</p><p class="summary en" hidden>{project.summaryEn}</p>
           {project.contextZh && <p class="context zh">{project.contextZh}</p>}
           {project.contextEn && <p class="context en" hidden>{project.contextEn}</p>}
-          {project.demoUrl && <a class="visit" href={project.demoUrl} target="_blank" rel="noreferrer"><span class="zh">访问项目</span><span class="en" hidden>Visit project</span> <b>↗</b></a>}
+          {project.demoUrl && <a class="visit" href={project.demoUrl} target="_blank" rel="noreferrer"><span class="zh">{project.name === 'calculator-toolkit' ? '使用免费工时卡计算器' : '访问项目'}</span><span class="en" hidden>{project.name === 'calculator-toolkit' ? 'Free time card calculator' : 'Visit project'}</span> <b>↗</b></a>}
         </div>
         <figure class="project-shot">
           {project.image ? <img src={project.image} alt={`${displayName(project.name)} preview`} loading="lazy" /> : <div class="pending"><span>WORK IN PROGRESS</span></div>}

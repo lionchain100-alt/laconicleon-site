@@ -1,6 +1,17 @@
 {
   "projects": [
     {
+      "name": "calculator-toolkit",
+      "visibility": "private",
+      "status": "published",
+      "summaryZh": "无需注册的工时与费用计算工具",
+      "summaryEn": "Browser calculators for work time and fees",
+      "contextZh": "我制作的 Time Card 工具支持一周或两周的上下班打卡、多段班次，以及按输入时薪估算毛工资。计算以原始分钟数为基础；它不能代替雇主的考勤记录、加班规则或工资单。",
+      "contextEn": "I make this time card calculator for one or two weeks of clock-in/out punches, split shifts and a straight-rate gross-pay estimate. It preserves the original minutes; it does not replace employer records, overtime rules or a payslip.",
+      "demoUrl": "https://calculator-toolkit.com/time-card-calculator/",
+      "updatedAt": "2026-12-09"
+    },
+    {
       "name": "seating-chart-maker",
       "visibility": "private",
       "status": "published",
